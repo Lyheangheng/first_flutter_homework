@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # my_flutter_antin
 
 A new Flutter project.
@@ -15,3 +16,6 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# first_flutter_homework
+>>>>>>> cb9d3490079a78423953997a72aa42c2f6647be8
